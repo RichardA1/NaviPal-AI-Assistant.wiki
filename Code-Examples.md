@@ -11,3 +11,9 @@ data:
 target:
   entity_id: tts.home_assistant_cloud
 ```
+
+You can also use templates in the "message:" section:
+```yaml
+data:
+  message: It is {{ now().strftime('%-I:%M %p') }}
+```
