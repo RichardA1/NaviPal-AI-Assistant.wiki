@@ -1,4 +1,4 @@
-## Prototype Parts List:
+![](https://github.com/RichardA1/Assistive%20AI%20Toy%20-%20ESP32-S3-N8R2.png)## Prototype Parts List:
 
 * 1 x [ESP32-S3-N8R2](https://www.amazon.com/dp/B0B6HT7V7P)
 * 1 x [INMP441 I2S MEMS Microphone Module](https://www.amazon.com/dp/B09G4RNT3G)
