@@ -1,5 +1,6 @@
 ## Push Text-to-speech (TTS) to the speaker:
-Here is an example fo the YAML code for simple text to speech:
+Note: this is code that would be used in an Automation or Script for Home assistant
+Here is an example for the YAML code for simple text to speech:
 ```yaml
 action: tts.speak
 data:
