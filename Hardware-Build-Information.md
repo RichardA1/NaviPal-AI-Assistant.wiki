@@ -1,4 +1,4 @@
-![](https://github.com/RichardA1/Assistive%20AI%20Toy%20-%20ESP32-S3-N8R2.png)## Prototype Parts List:
+## Prototype Parts List:
 
 * 1 x [ESP32-S3-N8R2](https://www.amazon.com/dp/B0B6HT7V7P)
 * 1 x [INMP441 I2S MEMS Microphone Module](https://www.amazon.com/dp/B09G4RNT3G)
@@ -17,9 +17,9 @@
 * 3 x [6x3mm round Neodymium Magnets](https://www.amazon.com/dp/B0CCXLS8QM)
 * 1 x [Latching Mini ON/Off Switch](https://www.amazon.com/dp/B086L2GPGX)
 
-## Wiering Diagram:
+## Wiring Diagram:
 
-![This is the wireing diagram for the electronics.](/Assistive%20AI%20Toy%20-%20ESP32-S3-N8R2.png)
+![This is the wiring diagram for the electronics.](https://github.com/RichardA1/Assistive-AI-Toy/blob/main/Assistive%20AI%20Toy%20-%20ESP32-S3-N8R2.png?raw=true)
 
 ### Pin Mapping:
 
