@@ -21,7 +21,7 @@ data:
 
 ## Scripts:
 ### Announce My Tasks
-`sequence:
+```sequence:
   - action: todo.get_items
     metadata: {}
     data:
@@ -55,4 +55,4 @@ data:
       entity_id: tts.home_assistant_cloud
 alias: Announce My Tasks
 description: ""
-`
+```
