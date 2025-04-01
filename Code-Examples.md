@@ -6,9 +6,9 @@ action: tts.speak
 data:
   message: It is time #The message you want to send
   language: en-US
-  media_player_entity_id: media_player.boo #The media player you want to target
+  media_player_entity_id: media_player.navipals_box_media_player #The media player you want to target
   options:
-    voice: DavisNeural #This is for the voice you want to use
+    voice: SteffanNeural #This is for the voice you want to use
 target:
   entity_id: tts.home_assistant_cloud
 ```
