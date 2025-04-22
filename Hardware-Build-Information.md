@@ -19,7 +19,8 @@
 
 ## Wiring Diagram:
 
-![This is the wiring diagram for the electronics.](https://github.com/RichardA1/Assistive-AI-Toy/blob/main/Assistive%20AI%20Toy%20-%20ESP32-S3-N8R2.png?raw=true)
+![This is the wiring diagram for the electronics.](https://github.com/RichardA1/NaviPal-AI-Assistant/blob/main/NaviPal%20ESP32-S3_V1.2_bb.png?raw=true)
+
 
 ### Pin Mapping:
 
