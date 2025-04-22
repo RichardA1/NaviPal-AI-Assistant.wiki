@@ -27,9 +27,9 @@ Here is the pin mapping table:
 
 | INMP441 Microphone  |     Speaker    | LED Strip WS2812B  | Input Switch  | Battery level  | Boost 1000  |
 |      :---:          |   :---:        |         :---:      |     :---:     |   :---:        |   :---:     |
-| GPIO 4 --> SD       | GPIO 8 --> DIN |   GPIO 9 --> Din   |    GPIO 10    | GPIO 5 --> LBO | 5V --> 5V   |
+| GPIO 8 --> SD       | GPIO 15 --> DIN |   GPIO 16 --> Din   |    GPIO 10    | GPIO 5 --> LBO | 5V --> 5V   |
 | GPIO 3 --> WS       | GPIO 6 --> LRC |                    |               |                |             |
-| GPIO 2 --> SCK      | GPIO 7 -> BLCK |                    |               |                |             |
+| GPIO 46 --> SCK      | GPIO 7 -> BLCK |                    |               |                |             |
 | 3v3 --> VDD         | 3v3 --> Vin    | Vin  --> (5v)Vin   |               |                |             |
 | GND --> GND & L/R   | GND --> Gnd    | GND --> GND        | GND           |                | GND --> GND |
 
